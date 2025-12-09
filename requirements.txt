@@ -1,0 +1,15 @@
+librosa>=0.10.0
+matplotlib>=3.7.0
+numpy>=1.23.0
+datasets>=2.14.0
+soundfile>=0.12.1
+gradio>=4.0.0
+torch>=2.8.0
+torchcodec>=0.8.0
+ffmpeg-python>=0.2.0
+transformers>=4.30.0
+ipython>=8.0.0
+sentencepiece>=0.1.99
+evaluate>=0.4.0
+jiwer>=3.0.0
+
